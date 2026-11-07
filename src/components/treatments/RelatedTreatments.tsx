@@ -6,7 +6,7 @@ interface RelatedTreatmentsProps {
   currentCategory: 'face' | 'body'
 }
 
-export function RelatedTreatments({ relatedSlugs, currentCategory }: RelatedTreatmentsProps) {
+export function RelatedTreatments({ relatedSlugs }: RelatedTreatmentsProps) {
   const related = relatedSlugs
     .slice(0, 3)
     .map((slug) => localTreatments.find((t) => t.slug === slug))
