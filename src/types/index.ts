@@ -62,6 +62,7 @@ export interface SpaPackage {
   priceDisplay: string
   valueDisplay: string
   included: string[]
+  treatmentPrices: (string | null)[]
   benefits: string
   featured: boolean
   heroImageQuery: string

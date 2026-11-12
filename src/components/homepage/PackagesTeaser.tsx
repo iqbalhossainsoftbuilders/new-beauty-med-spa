@@ -1,27 +1,20 @@
+'use client'
 import Link from 'next/link'
-import { BOOKING_URL } from '@/lib/utils'
+import Image from 'next/image'
+import { IMAGES } from '@/lib/images'
 
-const FEATURED_PACKAGES = [
+const PACKAGE_CATEGORIES = [
   {
-    name: 'Gold Package',
-    area: 'Full Face & Neck',
-    price: '$8,000',
-    value: '$10,700',
-    treatments: ['8 Morpheus8 Treatments', '8 HIFU Face & Neck', '8 Full Face Skin Tightening', '3 Laser PRX Sessions'],
+    label: 'Face Packages',
+    description: 'Targeted combinations for facial lifting, skin renewal, and total rejuvenation.',
+    examples: ['Full Face', 'Gold Package', 'Look at That Smile', 'Turn Back Time'],
+    image: IMAGES.heroFace,
   },
   {
-    name: 'Full Face',
-    area: 'Face · Eyes · Neck',
-    price: '$6,480',
-    value: '$10,070',
-    treatments: ['Lower Face Lifting', 'Neck Rejuvenation', 'Eye Area Renewal', 'Skincare Products'],
-  },
-  {
-    name: 'Full Body',
-    area: 'Complete Body',
-    price: '$11,700',
-    value: '$17,220',
-    treatments: ['Abdomen Contouring', 'Thigh Sculpting', 'Buttocks Lifting', 'Arm Tightening'],
+    label: 'Body Packages',
+    description: 'Sculpting and tightening bundles for a contoured, confident silhouette.',
+    examples: ['Full Body', 'Sexy Bash', 'Shake That Booty', 'The Dreamer'],
+    image: IMAGES.heroBody,
   },
 ]
 
@@ -31,47 +24,49 @@ export function PackagesTeaser() {
       <div className="max-w-7xl mx-auto px-6">
         <div className="text-center mb-16">
           <p className="section-label mb-4">Bundle & Save</p>
-          <h2 className="font-cormorant text-editorial text-espresso">
-            Treatment Packages
-          </h2>
+          <h2 className="font-cormorant text-editorial text-espresso">Treatment Packages</h2>
           <span className="gold-line" />
           <p className="font-manrope text-sm text-taupe max-w-xl mx-auto mt-4">
-            Curated combinations of our most effective treatments at exceptional value.
+            Curated combinations of our most effective treatments at exceptional value. Save significantly when you bundle.
           </p>
         </div>
 
-        <div className="grid md:grid-cols-3 gap-6 mb-10">
-          {FEATURED_PACKAGES.map((pkg) => (
-            <div key={pkg.name} className="glass-panel rounded-2xl p-8 flex flex-col">
-              <p className="section-label mb-2">{pkg.area}</p>
-              <h3 className="font-cormorant text-2xl text-espresso mb-1">{pkg.name}</h3>
-              <div className="flex items-baseline gap-2 mb-4">
-                <span className="font-cormorant text-3xl text-gold font-semibold">{pkg.price}</span>
-                <span className="font-manrope text-xs text-taupe line-through">{pkg.value} value</span>
+        <div className="grid md:grid-cols-2 gap-8 mb-14">
+          {PACKAGE_CATEGORIES.map((cat) => (
+            <Link
+              key={cat.label}
+              href="/packages"
+              className="group relative overflow-hidden rounded-2xl min-h-[280px] flex flex-col justify-end border border-champagne hover:border-gold transition-all duration-500"
+            >
+              <Image
+                src={cat.image}
+                alt={cat.label}
+                fill
+                className="object-cover object-center transition-transform duration-700 group-hover:scale-105"
+                sizes="(max-width: 768px) 100vw, 50vw"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-charcoal/90 via-charcoal/40 to-transparent" />
+              <div className="relative z-10 p-8">
+                <h3 className="font-cormorant text-2xl text-ivory mb-2">{cat.label}</h3>
+                <p className="font-manrope text-xs text-ivory/70 leading-relaxed mb-4">{cat.description}</p>
+                <div className="flex flex-wrap gap-2 mb-4">
+                  {cat.examples.map((ex) => (
+                    <span key={ex} className="font-manrope text-xs bg-ivory/10 text-ivory/80 px-3 py-1 rounded-full border border-ivory/20">
+                      {ex}
+                    </span>
+                  ))}
+                </div>
+                <span className="font-manrope text-xs tracking-widest uppercase text-gold">
+                  View Packages →
+                </span>
               </div>
-              <ul className="space-y-1 mb-6 flex-1">
-                {pkg.treatments.map((t) => (
-                  <li key={t} className="font-manrope text-xs text-espresso flex items-start gap-2">
-                    <span className="text-gold mt-0.5 flex-shrink-0">✓</span>
-                    {t}
-                  </li>
-                ))}
-              </ul>
-              <a
-                href={BOOKING_URL}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="btn-gold text-xs py-3 text-center w-full"
-              >
-                Book This Package
-              </a>
-            </div>
+            </Link>
           ))}
         </div>
 
         <div className="text-center">
-          <Link href="/packages" className="btn-outline text-espresso px-8 py-3 text-xs">
-            View All Packages
+          <Link href="/packages" className="btn-gold px-10 py-4 text-sm">
+            Explore Our Packages
           </Link>
         </div>
       </div>

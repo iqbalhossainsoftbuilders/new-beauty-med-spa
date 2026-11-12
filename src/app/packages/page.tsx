@@ -44,12 +44,21 @@ export default function PackagesPage() {
                     <span className="font-cormorant text-3xl text-gold font-semibold">{pkg.priceDisplay}</span>
                     <span className="font-manrope text-xs text-taupe line-through">{pkg.valueDisplay} value</span>
                   </div>
-                  <ul className="space-y-1 mb-6 flex-1">
-                    {pkg.included.map((item) => (
-                      <li key={item} className="font-manrope text-xs text-espresso flex items-start gap-2">
-                        <span className="text-gold mt-0.5">✓</span>{item}
-                      </li>
-                    ))}
+                  <ul className="space-y-2 mb-6 flex-1">
+                    {pkg.included.map((item, idx) => {
+                      const price = pkg.treatmentPrices?.[idx]
+                      return (
+                        <li key={item} className="font-manrope text-xs text-espresso flex items-start justify-between gap-2">
+                          <span className="flex items-start gap-2">
+                            <span className="text-gold mt-0.5 flex-shrink-0">✓</span>
+                            {item}
+                          </span>
+                          {price && (
+                            <span className="text-gold font-semibold flex-shrink-0 ml-2">{price}</span>
+                          )}
+                        </li>
+                      )
+                    })}
                   </ul>
                   <a
                     href={BOOKING_URL}
@@ -80,12 +89,21 @@ export default function PackagesPage() {
                     <span className="font-cormorant text-3xl text-gold font-semibold">{pkg.priceDisplay}</span>
                     <span className="font-manrope text-xs text-taupe line-through">{pkg.valueDisplay} value</span>
                   </div>
-                  <ul className="space-y-1 mb-6 flex-1">
-                    {pkg.included.map((item) => (
-                      <li key={item} className="font-manrope text-xs text-espresso flex items-start gap-2">
-                        <span className="text-gold mt-0.5">✓</span>{item}
-                      </li>
-                    ))}
+                  <ul className="space-y-2 mb-6 flex-1">
+                    {pkg.included.map((item, idx) => {
+                      const price = pkg.treatmentPrices?.[idx]
+                      return (
+                        <li key={item} className="font-manrope text-xs text-espresso flex items-start justify-between gap-2">
+                          <span className="flex items-start gap-2">
+                            <span className="text-gold mt-0.5 flex-shrink-0">✓</span>
+                            {item}
+                          </span>
+                          {price && (
+                            <span className="text-gold font-semibold flex-shrink-0 ml-2">{price}</span>
+                          )}
+                        </li>
+                      )
+                    })}
                   </ul>
                   <a
                     href={BOOKING_URL}
