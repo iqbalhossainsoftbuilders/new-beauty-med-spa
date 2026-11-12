@@ -7,14 +7,14 @@ export const IMAGES = {
 
   // Treatments
   hydrafacial: 'https://images.unsplash.com/photo-1596755389378-c31d21fd1273?w=800&q=80&fit=crop&auto=format',
-  hifu: 'https://images.unsplash.com/photo-1565538810643-b5bdb714032a?w=800&q=80&fit=crop&auto=format',
-  microneedling: 'https://images.unsplash.com/photo-1598440947619-2c35fc9aa908?w=800&q=80&fit=crop&auto=format',
-  coolsculpting: 'https://images.unsplash.com/photo-1527799820374-dcf8d9d4a388?w=800&q=80&fit=crop&auto=format',
+  hifu: 'https://images.unsplash.com/photo-1512290923902-8a9f81dc236c?w=800&q=80&fit=crop&auto=format',
+  microneedling: 'https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?w=800&q=80&fit=crop&auto=format',
+  coolsculpting: 'https://images.unsplash.com/photo-1600334129128-685c5582fd35?w=800&q=80&fit=crop&auto=format',
 
   // Sections
   brandStatement: 'https://images.unsplash.com/photo-1552693673-1bf958298935?w=1600&q=85&fit=crop&auto=format',
   spaInterior: 'https://images.unsplash.com/photo-1512290923902-8a9f81dc236c?w=1200&q=80&fit=crop&auto=format',
-  skincare1: 'https://images.unsplash.com/photo-1583391733956-3750e0ff4e8b?w=800&q=80&fit=crop&auto=format',
+  skincare1: 'https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?w=800&q=80&fit=crop&auto=format',
   skincare2: 'https://images.unsplash.com/photo-1600334129128-685c5582fd35?w=800&q=80&fit=crop&auto=format',
   skincare3: 'https://images.unsplash.com/photo-1631729371254-42c2892f0e6e?w=800&q=80&fit=crop&auto=format',
   skincare4: 'https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?w=800&q=80&fit=crop&auto=format',

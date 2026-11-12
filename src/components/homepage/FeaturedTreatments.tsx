@@ -83,9 +83,13 @@ export function FeaturedTreatments() {
             </Link>
           ))}
         </div>
-        <div className="text-center mt-12">
-          <Link href="/face" className="btn-outline text-espresso px-8 py-3 text-xs mr-4">All Face Treatments</Link>
-          <Link href="/body" className="btn-outline text-espresso px-8 py-3 text-xs">All Body Treatments</Link>
+        <div className="flex flex-wrap gap-4 justify-center mt-12">
+          <Link href="/face" className="btn-gold px-8 py-3 text-xs">
+            All Face Treatments
+          </Link>
+          <Link href="/body" className="btn-dark px-8 py-3 text-xs">
+            All Body Treatments
+          </Link>
         </div>
       </div>
     </section>
