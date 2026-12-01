@@ -6,9 +6,9 @@ import { BOOKING_URL } from '@/lib/utils'
 import { trackBookingClick } from '@/lib/analytics'
 
 const NAV_LINKS = [
+  { label: 'Packages', href: '/packages' },
   { label: 'Face Treatments', href: '/face' },
   { label: 'Body Treatments', href: '/body' },
-  { label: 'Packages', href: '/packages' },
   { label: 'Before & After', href: '/before-after' },
   { label: 'About Us', href: '/about' },
   { label: 'Contact', href: '/contact' },

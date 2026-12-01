@@ -2,7 +2,7 @@ import type { SpaPackage } from '@/types'
 
 export const localPackages: SpaPackage[] = [
   {
-    name: 'Look at That Smile',
+    name: 'Lower Face Renewal',
     slug: 'look-at-that-smile',
     area: 'Lower Face',
     category: 'face',
@@ -22,7 +22,7 @@ export const localPackages: SpaPackage[] = [
     heroImageQuery: 'facial treatment spa luxury',
   },
   {
-    name: 'The True You',
+    name: 'Neck Renewal',
     slug: 'the-true-you',
     area: 'Neck',
     category: 'face',
@@ -43,7 +43,7 @@ export const localPackages: SpaPackage[] = [
     heroImageQuery: 'neck treatment beauty spa',
   },
   {
-    name: 'Turn Back Time',
+    name: 'The Eye Renewal',
     slug: 'turn-back-time',
     area: 'Eyes',
     category: 'face',
@@ -63,7 +63,7 @@ export const localPackages: SpaPackage[] = [
     heroImageQuery: 'eye treatment skincare luxury',
   },
   {
-    name: 'Full Face',
+    name: 'Complete Face Renewal',
     slug: 'full-face',
     area: 'Full Face',
     category: 'face',
@@ -72,9 +72,9 @@ export const localPackages: SpaPackage[] = [
     priceDisplay: '$6,480',
     valueDisplay: '$10,070',
     included: [
-      'Everything in Look at That Smile',
-      'Everything in The True You',
-      'Everything in Turn Back Time',
+      'Everything in Lower Face Renewal',
+      'Everything in Neck Renewal',
+      'Everything in The Eye Renewal',
       'Skincare Products',
     ],
     treatmentPrices: [null, null, null, null],
@@ -83,7 +83,7 @@ export const localPackages: SpaPackage[] = [
     heroImageQuery: 'luxury facial treatment woman glow',
   },
   {
-    name: 'Gold Package',
+    name: 'The Signature Face & Neck',
     slug: 'gold-package',
     area: 'Full Face & Neck',
     category: 'face',
@@ -103,7 +103,7 @@ export const localPackages: SpaPackage[] = [
     heroImageQuery: 'anti-aging luxury spa treatment',
   },
   {
-    name: 'The Dreamer',
+    name: 'Waistline Renewal',
     slug: 'the-dreamer',
     area: 'Abdomen',
     category: 'body',
@@ -121,7 +121,7 @@ export const localPackages: SpaPackage[] = [
     heroImageQuery: 'body contouring treatment spa',
   },
   {
-    name: 'Sexy Bash',
+    name: 'Thigh Contour & Smooth',
     slug: 'sexy-bash',
     area: 'Thighs',
     category: 'body',
@@ -140,7 +140,7 @@ export const localPackages: SpaPackage[] = [
     heroImageQuery: 'body sculpting legs spa',
   },
   {
-    name: 'Shake That Booty',
+    name: 'Lift & Contour',
     slug: 'shake-that-booty',
     area: 'Buttocks',
     category: 'body',
@@ -159,7 +159,7 @@ export const localPackages: SpaPackage[] = [
     heroImageQuery: 'body sculpting treatment luxury',
   },
   {
-    name: 'Non-Surgical Arm Sculpting',
+    name: 'Arm Sculpt & Smooth',
     slug: 'non-surgical-arm-sculpting',
     area: 'Arms',
     category: 'body',
@@ -178,7 +178,7 @@ export const localPackages: SpaPackage[] = [
     heroImageQuery: 'arms body treatment skincare',
   },
   {
-    name: 'Full Body',
+    name: 'Full Body Contouring',
     slug: 'full-body',
     area: 'Full Body',
     category: 'body',
@@ -187,10 +187,10 @@ export const localPackages: SpaPackage[] = [
     priceDisplay: '$11,700',
     valueDisplay: '$17,220',
     included: [
-      'Everything in The Dreamer (Abdomen)',
-      'Everything in Sexy Bash (Thighs)',
-      'Everything in Shake That Booty (Buttocks)',
-      'Everything in Non-Surgical Arm Sculpting',
+      'Everything in Waistline Renewal (Abdomen)',
+      'Everything in Thigh Contour & Smooth',
+      'Everything in Lift & Contour (Buttocks)',
+      'Everything in Arm Sculpt & Smooth',
     ],
     treatmentPrices: [null, null, null, null],
     benefits: 'The complete body transformation package. Comprehensive contouring, lifting, and tightening for the entire body.',

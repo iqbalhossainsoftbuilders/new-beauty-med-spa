@@ -21,7 +21,7 @@ export default function PackagesPage() {
           </h1>
           <span className="gold-line mx-0 mb-6" />
           <p className="font-manrope text-sm text-ivory/60 max-w-xl">
-            Comprehensive combinations of our most effective treatments at exceptional value.
+            Great results take a little consistency. Find a treatment series tailored to your goals—and save with a package.
           </p>
         </div>
       </section>

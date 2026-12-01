@@ -27,6 +27,10 @@ export default function ContactPage() {
                 <address className="not-italic leading-relaxed">
                   15622 Ventura Blvd<br />Encino, CA 91436
                 </address>
+                <div className="mt-3 inline-flex items-center gap-2 bg-gold/10 border border-gold/30 rounded-full px-4 py-2">
+                  <span className="text-gold">P</span>
+                  <span className="font-manrope text-xs text-espresso font-semibold">Free onsite parking — right in front of the spa</span>
+                </div>
               </div>
               <div>
                 <p className="font-semibold text-espresso mb-1">Phone</p>

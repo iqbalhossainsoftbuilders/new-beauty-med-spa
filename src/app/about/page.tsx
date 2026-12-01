@@ -33,22 +33,23 @@ export default function AboutPage() {
       <section className="py-20 bg-ivory">
         <div className="max-w-4xl mx-auto px-6">
           <p className="font-cormorant text-3xl text-espresso italic font-light mb-8 leading-snug">
-            "We believe every client deserves honest consultations, evidence-based treatments, and results that enhance their natural beauty."
+            Expert guidance. Thoughtful details. Care that feels personal.
           </p>
           <span className="gold-line mx-0 mb-8" />
           <div className="font-manrope text-sm text-taupe leading-relaxed space-y-4">
             <p>
-              New Beauty Med Spa is a premier destination for advanced non-surgical aesthetic treatments,
-              located at 15622 Ventura Blvd in the heart of Encino, Los Angeles.
+              Located in the heart of Encino, New Beauty Med Spa pairs advanced aesthetic treatments with
+              attentive, one-on-one care. For more than four years, we&apos;ve welcomed thousands of clients and
+              built our experience around helping each person feel informed, comfortable, and cared for.
             </p>
             <p>
-              Our team of experienced specialists combines deep medical expertise with an individualized
-              approach to beauty. We stay at the forefront of aesthetic medicine, offering the most
-              effective and safe non-surgical treatments available.
+              We believe the details matter. From listening closely to your goals and explaining your options to
+              making your visit easy from the moment you arrive, our team is here to make every step feel
+              considered. Onsite parking is conveniently located right in front of the spa.
             </p>
             <p>
-              From signature HydraFacials to advanced HIFU lifting, body contouring, and injectables —
-              every treatment is performed with precision, care, and a commitment to natural-looking results.
+              Whether you&apos;re exploring a facial, skin tightening, body contouring, or injectables, we&apos;ll help you
+              find an approach tailored to you—with a focus on refreshed, natural-looking results.
             </p>
           </div>
         </div>

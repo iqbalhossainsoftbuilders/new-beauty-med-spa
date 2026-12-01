@@ -1,15 +1,16 @@
 'use client'
 import { useState, useEffect } from 'react'
 import Link from 'next/link'
+import Image from 'next/image'
 import { cn } from '@/lib/utils'
 import { BOOKING_URL } from '@/lib/utils'
 import { trackBookingClick } from '@/lib/analytics'
 import { MobileMenu } from './MobileMenu'
 
 const NAV_LINKS = [
+  { label: 'Packages', href: '/packages' },
   { label: 'Face', href: '/face' },
   { label: 'Body', href: '/body' },
-  { label: 'Packages', href: '/packages' },
   { label: 'Before & After', href: '/before-after' },
   { label: 'About', href: '/about' },
   { label: 'Contact', href: '/contact' },
@@ -37,14 +38,15 @@ export function SiteHeader() {
       >
         <div className="max-w-7xl mx-auto px-6 flex items-center justify-between">
           {/* Logo */}
-          <Link
-            href="/"
-            className="font-cormorant text-xl font-semibold tracking-wide-xl text-espresso uppercase"
-          >
-            New Beauty
-            <span className="block text-xs font-manrope tracking-wide-2xl text-gold font-normal">
-              Med Spa
-            </span>
+          <Link href="/" className="flex items-center">
+            <Image
+              src="/logo.png"
+              alt="New Beauty Med Spa"
+              width={80}
+              height={82}
+              className={cn('transition-all duration-500 object-contain', scrolled ? 'h-10 w-auto' : 'h-14 w-auto')}
+              priority
+            />
           </Link>
 
           {/* Desktop nav */}

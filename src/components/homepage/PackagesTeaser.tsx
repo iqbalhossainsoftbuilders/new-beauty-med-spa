@@ -27,7 +27,7 @@ export function PackagesTeaser() {
           <h2 className="font-cormorant text-editorial text-espresso">Treatment Packages</h2>
           <span className="gold-line" />
           <p className="font-manrope text-sm text-taupe max-w-xl mx-auto mt-4">
-            Curated combinations of our most effective treatments at exceptional value. Save significantly when you bundle.
+            Great results take a little consistency. Find a treatment series tailored to your goals—and save with a package.
           </p>
         </div>
 
