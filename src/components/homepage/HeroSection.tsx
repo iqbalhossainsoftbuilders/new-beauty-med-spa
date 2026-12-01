@@ -7,7 +7,6 @@ import { BOOKING_URL } from '@/lib/utils'
 
 const SLIDES = [
   {
-    type: 'image' as const,
     src: 'https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?w=1600&q=85&fit=crop&auto=format',
     alt: 'Luxury facial treatment at New Beauty Med Spa',
     headline: 'Redefine\nYour Beauty',
@@ -15,7 +14,6 @@ const SLIDES = [
     label: 'Facial Treatments',
   },
   {
-    type: 'image' as const,
     src: 'https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=1600&q=85&fit=crop&auto=format',
     alt: 'Advanced skin care treatment',
     headline: 'Science\nMeets Luxury',
@@ -23,13 +21,11 @@ const SLIDES = [
     label: 'Skin Rejuvenation',
   },
   {
-    type: 'video' as const,
-    youtubeId: 'U7mPqycQ0tQ',
-    poster: 'https://images.unsplash.com/photo-1552693673-1bf958298935?w=1600&q=85&fit=crop&auto=format',
-    alt: 'Spa treatment video',
+    src: 'https://images.unsplash.com/photo-1512290923902-8a9f81dc236c?w=1600&q=85&fit=crop&auto=format',
+    alt: 'Specialist performing facial treatment',
     headline: 'Feel the\nDifference',
     sub: 'Non-surgical. Non-invasive. Transformative. Discover our signature treatments.',
-    label: 'Our Experience',
+    label: 'Expert Care',
   },
 ]
 
@@ -59,7 +55,7 @@ export function HeroSection() {
       onMouseEnter={() => setIsPlaying(false)}
       onMouseLeave={() => setIsPlaying(true)}
     >
-      {/* Background media */}
+      {/* Background images */}
       <AnimatePresence mode="wait">
         <motion.div
           key={current}
@@ -69,42 +65,16 @@ export function HeroSection() {
           transition={{ duration: 1.2, ease: 'easeInOut' }}
           className="absolute inset-0 z-0"
         >
-          {slide.type === 'video' ? (
-            <>
-              {/* YouTube iframe background */}
-              <div className="absolute inset-0 overflow-hidden">
-                <iframe
-                  src={`https://www.youtube.com/embed/${slide.youtubeId}?autoplay=1&mute=1&loop=1&playlist=${slide.youtubeId}&controls=0&showinfo=0&rel=0&iv_load_policy=3&modestbranding=1&playsinline=1&enablejsapi=1`}
-                  title="Spa treatment video"
-                  allow="autoplay; encrypted-media"
-                  className="absolute w-[300%] h-[300%] -top-[100%] -left-[100%] pointer-events-none"
-                  style={{ opacity: 0.7 }}
-                />
-                {/* Fallback poster in case iframe blocked */}
-                <Image
-                  src={slide.poster}
-                  alt={slide.alt}
-                  fill
-                  className="object-cover object-center -z-10"
-                  sizes="100vw"
-                />
-              </div>
-              <div className="absolute inset-0 bg-gradient-to-br from-charcoal/75 via-espresso/55 to-charcoal/70" />
-            </>
-          ) : (
-            <>
-              <Image
-                src={slide.src}
-                alt={slide.alt}
-                fill
-                priority={current === 0}
-                className="object-cover object-center"
-                sizes="100vw"
-                style={{ animation: 'kenburns 12s ease-in-out forwards' }}
-              />
-              <div className="absolute inset-0 bg-gradient-to-br from-charcoal/75 via-espresso/55 to-charcoal/70" />
-            </>
-          )}
+          <Image
+            src={slide.src}
+            alt={slide.alt}
+            fill
+            priority={current === 0}
+            className="object-cover object-center"
+            sizes="100vw"
+            style={{ animation: 'kenburns 12s ease-in-out forwards' }}
+          />
+          <div className="absolute inset-0 bg-gradient-to-br from-charcoal/75 via-espresso/55 to-charcoal/70" />
         </motion.div>
       </AnimatePresence>
 
@@ -156,7 +126,6 @@ export function HeroSection() {
 
       {/* Slide controls */}
       <div className="absolute bottom-10 left-1/2 -translate-x-1/2 z-20 flex flex-col items-center gap-4">
-        {/* Dots */}
         <div className="flex items-center gap-3">
           {SLIDES.map((s, i) => (
             <button
@@ -169,7 +138,6 @@ export function HeroSection() {
             </button>
           ))}
         </div>
-        {/* Current label */}
         <AnimatePresence mode="wait">
           <motion.span
             key={`label-${current}`}
@@ -200,7 +168,6 @@ export function HeroSection() {
         ›
       </button>
 
-      {/* Scroll indicator */}
       <div className="absolute bottom-10 left-8 z-10 hidden md:flex flex-col items-center gap-2">
         <div className="w-px h-12 bg-gradient-to-b from-gold/60 to-transparent animate-float" />
       </div>
